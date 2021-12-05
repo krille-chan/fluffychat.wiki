@@ -3,14 +3,16 @@
 There are plenty of cases, which can not be tested easily in automated UI tests. We need to check all cases on the specified platforms. Please comment below, what you can confirm that it is (still) working or broken with the current release candidate.
 
 ## iOS / iPadOS
+
 1. - [ ] App receives push notifications when it is in background/terminated
 2. - [ ] QR Code scanner can still scan links to start a new chat
 3. - [ ] Recording and playing voice messages works
-4. - [ ] Sending and downloading files/images works
-5. - [ ] Sharing texts/files/images from other apps to FluffyChat works
+4. - [ ] Sending and downloading files/images works
+5. - [ ] Sharing texts/files/images from other apps to FluffyChat works
 6. - [ ] Login with single sign on works
 
 ## Android
+
 7. - [ ] App receives push notifications when it is in background/terminated
 8. - [ ] QR Code scanner can still scan links to start a new chat
 9. - [ ] Recording and playing voice messages works
