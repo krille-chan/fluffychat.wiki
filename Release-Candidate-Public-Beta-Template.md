@@ -13,23 +13,24 @@ There are plenty of cases, which can not be tested easily in automated UI tests.
 
 ## Android
 
-7. - [ ] App receives push notifications when it is in background/terminated
-8. - [ ] QR Code scanner can still scan links to start a new chat
-9. - [ ] Recording and playing voice messages works
-10. - [ ] Sending and downloading files/images works
-11. - [ ] Sharing texts/files/images from other apps to FluffyChat works
-12. - [ ] Login with single sign on works
+7. - [ ] App receives push notifications over Firebase Cloud Messaging when it is in background/terminated
+8. - [ ] App receives push notifications over Unified Push when it is in background/terminated
+9. - [ ] QR Code scanner can still scan links to start a new chat
+10. - [ ] Recording and playing voice messages works
+11. - [ ] Sending and downloading files/images works
+12. - [ ] Sharing texts/files/images from other apps to FluffyChat works
+13. - [ ] Login with single sign on works
 
 ## Linux Desktop
-13. - [ ] Notifications for rooms, which are not in foreground, are working
-14. - [ ] Sending and downloading files works
+14. - [ ] Notifications for rooms, which are not in foreground, are working
+15. - [ ] Sending and downloading files works
 
 ## Web version
-15. - [ ] Notifications for rooms, which are not in foreground, are working
-16. - [ ] Sending and downloading files works
+16. - [ ] Notifications for rooms, which are not in foreground, are working
+17. - [ ] Sending and downloading files works
 
 ## Any platform
-17. - [ ] Emote settings globally and for rooms are functional
+18. - [ ] Emote settings globally and for rooms are functional
 
 # Join the public beta
 
