@@ -1,6 +1,6 @@
 This article describes how you can join the public beta program of FluffyChat on each platform.
 
-### iOS and iPadOS
+## iOS and iPadOS
 
 You can install the latest release candidate of FluffyChat by using TestFlight:
 
