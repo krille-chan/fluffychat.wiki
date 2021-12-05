@@ -1,4 +1,4 @@
-This article describes how you can join the public beta program of FluffyChat on each platform.
+# Join the public beta
 
 ## iOS and iPadOS
 
@@ -31,3 +31,10 @@ Also the `edge` channel contains the latest builds from main if you like.
 ## Web
 
 At the moment, the web version is always built from main anyway.
+
+
+# Manual test list
+
+### iOS / iPadOS
+1.1. - [ ] App receives push notifications when it is in background/terminated
+1.2. - [ ] QR Code scanner can still scan links to start a new chat
