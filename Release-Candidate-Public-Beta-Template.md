@@ -8,8 +8,8 @@ There are plenty of cases, which can not be tested easily in automated UI tests.
 2. - [ ] QR Code scanner can still scan links to start a new chat
 3. - [ ] Recording and playing voice messages works
 4. - [ ] Sending and downloading files/images works
-5. - [ ] Sharing texts/files/images from other apps to FluffyChat works
-6. - [ ] Login with single sign on works
+5. - [ ] Sharing texts/files/images from other apps to FluffyChat works
+6. - [ ] Login with single sign on works
 
 ## Android
 
@@ -17,22 +17,24 @@ There are plenty of cases, which can not be tested easily in automated UI tests.
 8. - [ ] App receives push notifications over Unified Push when it is in background/terminated
 9. - [ ] QR Code scanner can still scan links to start a new chat
 10. - [ ] Recording and playing voice messages works
-11. - [ ] Sending and downloading files/images works
-12. - [ ] Sharing texts/files/images from other apps to FluffyChat works
-13. - [ ] Login with single sign on works
+11. - [ ] Sending and downloading files/images works
+12. - [ ] Sharing texts/files/images from other apps to FluffyChat works
+13. - [ ] Login with single sign on works
 
 ## Linux Desktop
-14. - [ ] Notifications for rooms, which are not in foreground, are working
-15. - [ ] Sending and downloading files works
+14. - [ ] Notifications for rooms, which are not in foreground, are working
+15. - [ ] Sending and downloading files works
 
 ## Web version
-16. - [ ] Notifications for rooms, which are not in foreground, are working
-17. - [ ] Sending and downloading files works
+16. - [ ] Notifications for rooms, which are not in foreground, are working
+17. - [ ] Sending and downloading files works
 
 ## Any platform
-18. - [ ] Emote settings globally and for rooms are functional
+18. - [ ] Emote settings globally and for rooms are functional
 
-# Join the public beta
+---
+
+# How to join the public beta
 
 ## iOS and iPadOS
 
