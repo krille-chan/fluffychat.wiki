@@ -50,7 +50,7 @@ https://testflight.apple.com/join/fhMtOXc0
 
 You can join the public beta program in the PlayStore:
 
-https://play.google.com/store/apps/details?id=chat.fluffy.fluffychat
+https://play.google.com/apps/testing/chat.fluffy.fluffychat
 
 > Please note: Google reviews all apps in the PlayStore Beta track manually. This can take several days so the new version might not be out yet at the time you see this post.
 
