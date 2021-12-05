@@ -26,7 +26,7 @@
 If you report any kind of Bug, please first search for it at the [existing issues](https://gitlab.com/famedly/fluffychat/-/issues).
 
 If there is none, please start by creating an issue by filling out the issue template to your best effort.
-That means, as a minimum, you need to include the Version you are using and include a description of what went wrong.
+That means, as a minimum, you need to include the Version and the System you are using also include a description of what went wrong.
 If possible, please also include a screenshot!
 
 # Intermediate
