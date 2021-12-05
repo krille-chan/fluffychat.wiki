@@ -1,0 +1,64 @@
+# Manual test list
+
+There are plenty of cases, which can not be tested easily in automated UI tests. We need to check all cases on the specified platforms. Please comment below, what you can confirm that it is (still) working or broken with the current release candidate.
+
+## iOS / iPadOS
+1. - [ ] App receives push notifications when it is in background/terminated
+2. - [ ] QR Code scanner can still scan links to start a new chat
+3. - [ ] Recording and playing voice messages works
+4. - [ ] Sending and downloading files/images works
+5. - [ ] Sharing texts/files/images from other apps to FluffyChat works
+6. - [ ] Login with single sign on works
+
+## Android
+7. - [ ] App receives push notifications when it is in background/terminated
+8. - [ ] QR Code scanner can still scan links to start a new chat
+9. - [ ] Recording and playing voice messages works
+10. - [ ] Sending and downloading files/images works
+11. - [ ] Sharing texts/files/images from other apps to FluffyChat works
+12. - [ ] Login with single sign on works
+
+## Linux Desktop
+13. - [ ] Notifications for rooms, which are not in foreground, are working
+14. - [ ] Sending and downloading files works
+
+## Web version
+15. - [ ] Notifications for rooms, which are not in foreground, are working
+16. - [ ] Sending and downloading files works
+
+## Any platform
+17. - [ ] Emote settings globally and for rooms are functional
+
+# Join the public beta
+
+## iOS and iPadOS
+
+You can install the latest release candidate of FluffyChat by using TestFlight:
+
+https://testflight.apple.com/join/fhMtOXc0
+
+## Android
+
+### PlayStore
+
+You can join the public beta program in the PlayStore:
+
+https://play.google.com/store/apps/details?id=chat.fluffy.fluffychat
+
+### F-Droid
+
+You can use our own F-Droid repository which always contains the last release candidates. You are also able to use the nightly repo to use the latest builds from the main branch:
+
+https://gitlab.com/famedly/fluffychat/-/blob/main/docs/fdroid_repo.md
+
+## Linux Desktop (including Linux Phones)
+
+You can just use the `candidate` channel of our Snap version:
+
+https://snapcraft.io/install/fluffychat/ubuntu
+
+Also the `edge` channel contains the latest builds from main if you like.
+
+## Web
+
+At the moment, the web version is always built from main anyway.
