@@ -1,6 +1,6 @@
 # Manual test list
 
-There are plenty of cases, which can not be tested easily in automated UI tests. We need to check all cases on the specified platforms. Please comment below, what you can confirm that it is (still) working or broken with the current release candidate.
+There are plenty of cases, which can not be tested easily in automated UI tests. We need to check all cases on the specified platforms. Please comment below, what you can confirm that it is (still) working or broken with the current release candidate. Also please report all regressions you can find.
 
 ## iOS / iPadOS
 
@@ -42,6 +42,8 @@ You can install the latest release candidate of FluffyChat by using TestFlight:
 
 https://testflight.apple.com/join/fhMtOXc0
 
+> Please note: Apple reviews all apps in public TestFlight manually. This can take several days so the new version might not be out yet at the time you see this post.
+
 ## Android
 
 ### PlayStore
@@ -49,6 +51,8 @@ https://testflight.apple.com/join/fhMtOXc0
 You can join the public beta program in the PlayStore:
 
 https://play.google.com/store/apps/details?id=chat.fluffy.fluffychat
+
+> Please note: Google reviews all apps in the PlayStore Beta track manually. This can take several days so the new version might not be out yet at the time you see this post.
 
 ### F-Droid
 
