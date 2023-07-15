@@ -1,17 +1,17 @@
 Welcome to the FluffyChat Wiki.
 
 # User Guides
-- [FluffyChats own F Droid repository ](https://gitlab.com/famedly/fluffychat/-/wikis/FluffyChats-own-F-Droid-repository)
-- [Push Notifications without Google Services ](https://gitlab.com/famedly/fluffychat/-/wikis/Push-Notifications-without-Google-Services)
-- [Quick account switching in FluffyChat ](https://gitlab.com/famedly/fluffychat/-/wikis/Quick-account-switching-in-FluffyChat)
+- [FluffyChats own F Droid repository ](https://github.com/krille-chan/fluffychat/wiki/FluffyChats-own-F-Droid-repository)
+- [Push Notifications without Google Services ](https://github.com/krille-chan/fluffychat/wiki/Push-Notifications-without-Google-Services)
+- [Quick account switching in FluffyChat ](https://github.com/krille-chan/fluffychat/wiki/Quick-account-switching-in-FluffyChat)
 
 # Translator Guides
-- [Translators Guide](https://gitlab.com/famedly/fluffychat/-/wikis/Translators-Guide)
+- [Translators Guide](https://github.com/krille-chan/fluffychat/wiki/Translators-Guide)
 
 # Developer Guides
-- [Code Quality](https://gitlab.com/famedly/fluffychat/-/wikis/Code-Quality)
-- [FluffyChat Design Guidelines](https://gitlab.com/famedly/fluffychat/-/wikis/FluffyChat-Design-Guidelines)
-- [How To Build](https://gitlab.com/famedly/fluffychat/-/wikis/How-To-Build)
-- [How to create your own FluffyChat fork](https://gitlab.com/famedly/fluffychat/-/wikis/How-to-create-your-own-FluffyChat-fork)
-- [Publish a new Release](https://gitlab.com/famedly/fluffychat/-/wikis/Publish-a-new-Release)
-- [Release Candidate Public Beta Template](https://gitlab.com/famedly/fluffychat/-/wikis/Release-Candidate-Public-Beta-Template)
+- [Code Quality](https://github.com/krille-chan/fluffychat/wiki/Code-Quality)
+- [FluffyChat Design Guidelines](https://github.com/krille-chan/fluffychat/wiki/FluffyChat-Design-Guidelines)
+- [How To Build](https://github.com/krille-chan/fluffychat/wiki/How-To-Build)
+- [How to create your own FluffyChat fork](https://github.com/krille-chan/fluffychat/wiki/How-to-create-your-own-FluffyChat-fork)
+- [Publish a new Release](https://github.com/krille-chan/fluffychat/wiki/Publish-a-new-Release)
+- [Release Candidate Public Beta Template](https://github.com/krille-chan/fluffychat/wiki/Release-Candidate-Public-Beta-Template)
