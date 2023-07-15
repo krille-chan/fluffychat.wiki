@@ -2,7 +2,7 @@
 
 2. Clone the repo:
 ```
-git clone --recurse-submodules https://gitlab.com/famedly/fluffychat
+git clone --recurse-submodules https://github.com/krille-chan/fluffychat.git
 cd fluffychat
 ```
 
