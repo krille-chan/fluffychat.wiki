@@ -1,6 +1,6 @@
 ## 1. License
 FluffyChat is licensed under AGPL. Read the license
-(https://gitlab.com/ChristianPauly/fluffychat-flutter/-/blob/main/LICENSE) and 
+(https://github.com/krille-chan/fluffychat/blob/main/LICENSE) and
 make sure that your fork is open source under the same license and that you
 fulfill all requirements. Maybe you should consider contacting a lawyer **before**
 you publish your fork.
