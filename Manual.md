@@ -45,7 +45,7 @@ SSO is the most straightforward way of logging into Fluffychat.
 ## In the Settings
 ### How do I change the Look of my Client?
 ## Bug reporting basics
-If you report any kind of Bug, please first search for it at the [existing issues](https://gitlab.com/famedly/fluffychat/-/issues).
+If you report any kind of Bug, please first search for it at the [existing issues](https://github.com/krille-chan/fluffychat/issues).
 
 If there is none, please start by creating an issue by filling out the issue template to your best effort.
 That means, as a minimum, you need to include the Version and the System you are using also include a description of what went wrong.
