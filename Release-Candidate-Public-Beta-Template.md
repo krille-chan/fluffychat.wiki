@@ -61,8 +61,7 @@ https://play.google.com/apps/testing/chat.fluffy.fluffychat
 
 You can use our own F-Droid repository which always contains the last release candidates. You are also able to use the nightly repo to use the latest builds from the main branch:
 
-https://gitlab.com/famedly/fluffychat/-/blob/main/docs/fdroid_repo.md
-
+https://github.com/krille-chan/fluffychat/blob/main/docs/fdroid_repo.md
 ## Linux Desktop (including Linux Phones)
 
 You can just use the `candidate` channel of our Snap version:
