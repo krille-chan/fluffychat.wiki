@@ -2,7 +2,7 @@
 
 2. Clone the repo:
 ```
-git clone --recurse-submodules https://github.com/krille-chan/fluffychat.git
+git clone https://github.com/krille-chan/fluffychat.git
 cd fluffychat
 ```
 
@@ -17,11 +17,6 @@ cd fluffychat
 ### Android
 
 * Install CMake from the SDK Manager
-
-* Install ninja:
-```
-sudo apt install ninja-build
-```
 
 * Build with: `flutter build apk`
 
