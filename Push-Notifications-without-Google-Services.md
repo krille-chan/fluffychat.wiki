@@ -1,13 +1,14 @@
 # 🔔 How to Set Up Push Notifications in FluffyChat without Google Services
 
 Push notifications are a great way to make sure you don't miss important messages in FluffyChat. For users who do not use Google Services (for example Huawei Phones, Amazon Fire tablets or custom roms), setting up push notifications is slightly different.
+
 In this article, we'll show you how to configure push notifications on your Android device using the **ntfy** app.
 
 FluffyChat attempts to set up push notifications automatically every time you launch the app. However, if you do not have Google Services on your device, you may receive an error message. In this case, it is necessary to use the **ntfy** app.
 
 ## 🏪 Step 1: Installing and Setting Up ntfy
 
-1. If you already have FluffyChat installed but are not receiving push notifications, close the app completely (by swiping it away in the overview) and open the [Play Store] (or F-Droid) on your Android device.
+1. If you already have FluffyChat installed but are not receiving push notifications, close the app completely (by swiping it away in the overview) and open the **PlayStore** (or F-Droid) on your Android device.
 
 2. Search for the app [ntfy](https://play.google.com/store/apps/details?id=io.heckel.ntfy) and install it.
 
