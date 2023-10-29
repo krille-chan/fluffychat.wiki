@@ -7,7 +7,7 @@ FluffyChat attempts to set up push notifications automatically every time you la
 
 ## 🏪 Step 1: Installing and Setting Up ntfy
 
-1. If you already have FluffyChat installed but are not receiving push notifications, close the app completely (by swiping it away in the overview) and open the [Play Store] on your Android device.
+1. If you already have FluffyChat installed but are not receiving push notifications, close the app completely (by swiping it away in the overview) and open the [Play Store] (or F-Droid) on your Android device.
 
 2. Search for the app [ntfy](https://play.google.com/store/apps/details?id=io.heckel.ntfy) and install it.
 
