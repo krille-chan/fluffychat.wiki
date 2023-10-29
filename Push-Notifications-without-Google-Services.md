@@ -1,3 +1,5 @@
+# 🔔 How to Set Up Push Notifications in FluffyChat without Google Services
+
 Push notifications are a great way to make sure you don't miss important messages in FluffyChat. For users who do not use Google Services (for example Huawei Phones, Amazon Fire tablets or custom roms), setting up push notifications is slightly different.
 In this article, we'll show you how to configure push notifications on your Android device using the **ntfy** app.
 
