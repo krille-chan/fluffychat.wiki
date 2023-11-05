@@ -1,14 +1,14 @@
 Welcome to the FluffyChat Wiki.
 
-# User Guides
+# 👥 User Guides
 - [FluffyChats own F Droid repository ](https://github.com/krille-chan/fluffychat/wiki/FluffyChats-own-F-Droid-repository)
 - [Push Notifications without Google Services ](https://github.com/krille-chan/fluffychat/wiki/Push-Notifications-without-Google-Services)
 - [Quick account switching in FluffyChat ](https://github.com/krille-chan/fluffychat/wiki/Quick-account-switching-in-FluffyChat)
 
-# Translator Guides
+# 👁️‍🗨️ Translator Guides
 - [Translators Guide](https://github.com/krille-chan/fluffychat/wiki/Translators-Guide)
 
-# Developer Guides
+# 🧑‍💻️ Developer Guides
 - [Code Quality](https://github.com/krille-chan/fluffychat/wiki/Code-Quality)
 - [FluffyChat Design Guidelines](https://github.com/krille-chan/fluffychat/wiki/FluffyChat-Design-Guidelines)
 - [How To Build](https://github.com/krille-chan/fluffychat/wiki/How-To-Build)
