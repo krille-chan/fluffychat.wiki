@@ -1,6 +1,7 @@
 Welcome to the FluffyChat Wiki.
 
 # 👥 User Guides
+- [How to Find Users in FluffyChat](https://github.com/krille-chan/fluffychat/wiki/How-to-Find-Users-in-FluffyChat)
 - [FluffyChats own F Droid repository ](https://github.com/krille-chan/fluffychat/wiki/FluffyChats-own-F-Droid-repository)
 - [Push Notifications without Google Services ](https://github.com/krille-chan/fluffychat/wiki/Push-Notifications-without-Google-Services)
 - [Quick account switching in FluffyChat ](https://github.com/krille-chan/fluffychat/wiki/Quick-account-switching-in-FluffyChat)
