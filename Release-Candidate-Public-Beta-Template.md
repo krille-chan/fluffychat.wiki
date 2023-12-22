@@ -57,11 +57,6 @@ https://play.google.com/apps/testing/chat.fluffy.fluffychat
 
 > Please note: Google reviews all apps in the PlayStore Beta track manually. This can take several days so the new version might not be out yet at the time you see this post.
 
-### F-Droid
-
-You can use our own F-Droid repository which always contains the last release candidates. You are also able to use the nightly repo to use the latest builds from the main branch:
-
-https://github.com/krille-chan/fluffychat/blob/main/docs/fdroid_repo.md
 ## Linux Desktop (including Linux Phones)
 
 You can just use the `candidate` channel of our Snap version:
@@ -72,4 +67,4 @@ Also the `edge` channel contains the latest builds from main if you like.
 
 ## Web
 
-At the moment, the web version is always built from main anyway.
+Just use https://fluffychat.im/nightly
