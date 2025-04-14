@@ -1,9 +1,45 @@
 
 **This is WIP!**
 
+<!-- editorconfig-checker-disable -->
+<!-- prettier-ignore-start -->
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-[TOC]
+- [Basics](#basics)
+  - [Before being logged in](#before-being-logged-in)
+    - [How do I log in with username and password?](#how-do-i-log-in-with-username-and-password)
+    - [How do I log in with SSO (For example Mozilla or Element One)?](#how-do-i-log-in-with-sso-for-example-mozilla-or-element-one)
+  - [In the Room list](#in-the-room-list)
+    - [How do I start a new room?](#how-do-i-start-a-new-room)
+    - [How do I start a new direct message?](#how-do-i-start-a-new-direct-message)
+    - [How do I join an existing room?](#how-do-i-join-an-existing-room)
+    - [How do I join an existing room on another server?](#how-do-i-join-an-existing-room-on-another-server)
+  - [In a Room or Direct Message](#in-a-room-or-direct-message)
+    - [How do I change the title of a room I manage?](#how-do-i-change-the-title-of-a-room-i-manage)
+    - [How do I change the topic of a room I manage?](#how-do-i-change-the-topic-of-a-room-i-manage)
+    - [How do I change the permissions of a room I manage?](#how-do-i-change-the-permissions-of-a-room-i-manage)
+  - [In the User Profile](#in-the-user-profile)
+    - [How do I change my Display Name?](#how-do-i-change-my-display-name)
+    - [How do I change my Avatar?](#how-do-i-change-my-avatar)
+  - [In the Settings](#in-the-settings)
+    - [How do I change the Look of my Client?](#how-do-i-change-the-look-of-my-client)
+  - [Bug reporting basics](#bug-reporting-basics)
+- [Intermediate](#intermediate)
+  - [Emotes](#emotes)
+    - [What are emotes?](#what-are-emotes)
+    - [Are Emotes the same as Sticker?](#are-emotes-the-same-as-sticker)
+    - [How do I use the Emotes setting?](#how-do-i-use-the-emotes-setting)
+    - [How do I use Emotes in chats?](#how-do-i-use-emotes-in-chats)
+    - [How do I use Emotes from others?](#how-do-i-use-emotes-from-others)
+  - [Bug Reporting with logs](#bug-reporting-with-logs)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+<!-- prettier-ignore-end -->
+<!-- editorconfig-checker-enable -->
 
 # Basics
 ## Before being logged in
