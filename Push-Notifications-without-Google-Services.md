@@ -4,6 +4,25 @@ Push notifications are a great way to make sure you don't miss important message
 
 FluffyChat attempts to set up push notifications automatically every time you launch the app. However, if you do not have Google Services on your device, you may receive an error message. In this case, it is necessary to use the an [UnifiedPush app](https://unifiedpush.org/#quick-start) such as Ntfy, UP-FCM Distributor (Google) or Conversations.
 
+<!-- editorconfig-checker-disable -->
+<!-- prettier-ignore-start -->
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Using Ntfy](#using-ntfy)
+  - [🏪 Step 1: Installing and Setting Up ntfy](#-step-1-installing-and-setting-up-ntfy)
+  - [🔋 Step 2: Deactivate Battery Optimization for ntfy](#-step-2-deactivate-battery-optimization-for-ntfy)
+  - [✅ Step 3: Checking Push Configuration in FluffyChat](#-step-3-checking-push-configuration-in-fluffychat)
+  - [🥳 Step 4: Receiving Push Notifications](#%F0%9F%A5%B3-step-4-receiving-push-notifications)
+- [Using Conversations](#using-conversations)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+<!-- prettier-ignore-end -->
+<!-- editorconfig-checker-enable -->
+
 ## Using Ntfy
 
 In this article, we'll show you how to configure push notifications on your Android device using the **ntfy** app.

@@ -1,3 +1,20 @@
+<!-- editorconfig-checker-disable -->
+<!-- prettier-ignore-start -->
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [1. License](#1-license)
+- [2. Disable end-to-end encryption!](#2-disable-end-to-end-encryption)
+- [3. Stay up to date!](#3-stay-up-to-date)
+- [4. Official Support](#4-official-support)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+<!-- prettier-ignore-end -->
+<!-- editorconfig-checker-enable -->
+
 ## 1. License
 FluffyChat is licensed under AGPL. Read the license
 (https://github.com/krille-chan/fluffychat/blob/main/LICENSE) and

@@ -2,6 +2,30 @@
 
 There are plenty of cases, which can not be tested easily in automated UI tests. We need to check all cases on the specified platforms. Please comment below, what you can confirm that it is (still) working or broken with the current release candidate. Also please report all regressions you can find.
 
+<!-- editorconfig-checker-disable -->
+<!-- prettier-ignore-start -->
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+  - [iOS / iPadOS](#ios--ipados)
+  - [Android](#android)
+  - [Linux Desktop](#linux-desktop)
+  - [Web version](#web-version)
+  - [Any platform](#any-platform)
+- [How to join the public beta](#how-to-join-the-public-beta)
+  - [iOS and iPadOS](#ios-and-ipados)
+  - [Android](#android-1)
+    - [PlayStore](#playstore)
+  - [Linux Desktop (including Linux Phones)](#linux-desktop-including-linux-phones)
+  - [Web](#web)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+<!-- prettier-ignore-end -->
+<!-- editorconfig-checker-enable -->
+
 ## iOS / iPadOS
 
 1. - [ ] App receives push notifications when it is in background/terminated
